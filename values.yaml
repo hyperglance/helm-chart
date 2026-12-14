@@ -1,4 +1,4 @@
-## Generated on: 01-10-2026 09:11:36
+## Generated on: 07-12-2026 14:19:32
 
 ## @section Hyperglance parameters
 ## Hyperglance Application Parameters
@@ -15,8 +15,6 @@ hyperglanceEnvVars:
   ## @param RUNNING_IN Set to "AWS" to enable IAM role assumption.
   RUNNING_IN: 
 
-  ## @param AWS_ENABLE_ACCESS_KEYS Set to true to enable the use of aws access key/secrets in the Hyperglance UI.
-  AWS_ENABLE_ACCESS_KEYS: true
 
   ## @param KUBE_SKIP_NAMESPACES Namespaces within Kubernetes clusters that Hyperglance should skip ingesting.
   KUBE_SKIP_NAMESPACES: 'kube-,openshift-'
@@ -49,56 +47,57 @@ httpdSSL:
   existingSecretName:
   certificate: |
     -----BEGIN CERTIFICATE-----
-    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
+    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
+    TNkS2qJuEeGAOCM8V+AGZQNNdNBE
     -----END CERTIFICATE-----
   key: |
-    -----BEGIN PRIVATE KEY-----
-    MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCzn+OdFOzxraOO
-    W84XOr0fIPVaIyqQD1P89kH6i1/yTXq2zmCF3R9HMtBBf25NX97AqggcQ1gVZRGH
-    M+asQVthgBt/qmSrSe/h2XuJ8KJKyDVsgaerll5ZeaA5P2viPUFGZcXizO0tJVym
-    QWLqH/cN5tTRP69v+6bBMc6dEh9vadGcZpvNVEjkmQgZ0ZBlodqHHc49X18hqt4p
-    2x2LKzLR9YMNQuadlNdxPPHNzrZwkbRrJ7vX1/2LRhz66ER6Xfvu9x4btXuoSvzG
-    au2lQVSuwXoFbr2OWMmChy7Q6d+sccsv1kfW1lbfp/w/9s/vZxCTfXr2dcUM6kZ8
-    qgtR2N89AgMBAAECggEAPPSlaUkQn3MtbcH5zihAxa+Jk20bpIePGOj4uu1RQgjI
-    /ABNASBo3OCBi7iS1e8SyI7q8axo19nUeO1D+nCzcgLnUgug3f/ZR+tl4QmoCXin
-    qIrXO4NrwTFlDghXtA7Vd+5RmQWx9wAW0NSfnJP8YttSnS/feUEM9cLROrxLrqLI
-    rYl/ACVrpsbgQ07sqm70/gXQiqvVO0+1hflsWLTKob0t3GEWXDnSUZPXDo4qvx0d
-    57P8rpMworp1cyCqHLsqbAVlqz7QxkY40qUiJSQTCcJh/1pazaACHmaVm4dgpocm
-    pCieQkFkrfGiBmU4YIm3PD1gTYX4mHylbMAiREP8AQKBgQDgd9vnnsCylkGITbsJ
-    kvixEHzNiJ72JiXhtJ7d32kdHWB04DL1t2zVIm99xiyIIvtehGZh2+OlrKFzf0oE
-    Y2Sy1zzWz/2HuL9r1GuxC0olEXSb6zWCpUSVuXwHYJdGsB1I1nZeV4BxucmBs/PM
-    WSs+3OpyXmpGyn/a+polp1xE6QKBgQDM22Z2MF4KkA/1jO0WjdSiIZnWKBXeCLkY
-    8HV/7DSaDOUs0qVGBIrtLlE4stqdY/c+o+D6jaLysNc3I7KKhoWK8ZsiRQlnK1Id
-    XfIa9reNYh5SHHnCAFgqOgaA7B8Sv3adG69yZY4sD+E93JiTiyjCit9SIzULuMdE
-    WvQZLwTjNQKBgGdeSuJq9QpIr3z5bryF9gh0M0TjOXDZOHCsIMzD6UADGzw3UsBc
-    671q0jT1YeR/V4q7JfrCrB7LVL4/S/KhYuoIvHef6Hzr0xrxA3bQYCCZ3T1AH7A+
-    M0tP05ICJSfkSlgUiwX+/aNhjy4vlIHyPjwAt+ZbHE3lSuOoq/vTCmahAoGAClCx
-    5BmjYpzGcPLbrVsO7esLOAFkuH1v9JWHFR3ruCYWFB+3OsNXy4GdjWFUKMCz3m+a
-    EIO5RMcqzxf5EYiciNaJnTwksRE5XUkxu7HYpEHgjPnqF5600cuCMFOzbNo/OsH+
-    H6CFfCqAiQDmnedP8hvUCurC7Qgs4IBD8lCvylECgYEAqQPEEP/3iPVh+HAqLn3X
-    CbZ0YOgZsE9QFmJCYmkF4f/g91PchuvV2T7ZoKqOyL+uu6z0OeoSznungujFPtSb
-    MDdKyiZ79TCgFvFY5p8EZaVOKGmXVw5DOBjdfAJepG/rrgu8uIWi4MoVASqED34U
-    Z2R6WaUqf1v+UMjqc404G/w=
-    -----END PRIVATE KEY-----
-  validateClient: false    
-  caBundle: 
+    -----BEGIN RSA PRIVATE KEY-----
+    MIIEpAIBAAKCAQEAztl8N/R8WIDcaSUjmEYCvoWh9Dfmw9IQ5+nJKcozuBOQhY+9
+    HCei/Sv05UnzH/MCM4yKYOvvNu8MuksIurm+kag5XxpLzwRMRb+ImwwaNi+OQIvm
+    esyBH4k+1IrDgndQGq+3ty5j/Jupv8PxO88RJa7xemGrixkoUpcvhjFo09nMYWcG
+    7uRKEDJXf+sT/o35D1z970KvjtROXbAg3QPdxKUv6FmHhtdKJYIobEHbzJRdql/w
+    mYBRIv4LdDoJ8cdmV4WAgUhqTPej/HW4BdVbNIryjwhF41EPhfnMCjQFZJaiE1KJ
+    8MX+ZFgr30m+GMklLjhHR94J3Fxdj58yeTdtcQIDAQABAoIBAGCnMSr4O64jMFqV
+    NwetFxUtXhq+kD7KBopHLG8xg28s/SfbnVLtlnRUOM92+XrhUxMBRZu6QwHZO4pF
+    C2Qs7MYk5AHzSJ8H9BfXQp6oTgspt3+jn2Ob8W3p9Ijd+jMZSz3dA6w9qgzcM7pe
+    dXcr72g7UayMvNp3O+czq8o5hjEOyf2W/6ifEMLXCp+WDGKpF53AaN6znmWbygOu
+    q5MlpiSloWMz9/p5piD8qxWJARzdJ4QvWaCXRZMgVbCvOnKcuZkrQ7h6paThgv70
+    01I5V8h8EuRO70w3sJlLJyUFiWG+a3LKEmnqYTjUy+U98HpkCyLRGAg/95giQDBf
+    HVDuQd0CgYEA3PdXvARl1YLaoaQzq2rHSXuzmbti3BalKfPweS5KMtVafuYqEEQt
+    xL9g/RDlbOhrYD2iHYmu4KeHyLWxtRvQTio7PElerp+ZbKNWDs4hYDisGFHDXYy5
+    GDcLx1Ei08P6EHcGJrD5MPp9fpRrWmkZq/y5jhahDcjbShQfWfmRiScCgYEA76Ur
+    5cZZSwe2yB54vGCrSeg2NteA6s7UyPqRH2MTgd6IS0N/O55N/mRxTh1sT61X19Hj
+    EZFnM9qr8szNpAuqqwQ2J2VtvZZRpw4ntYfzbkHziiiFksiUIWZShhi9EyupH52S
+    tUIeDKlUWMIwQjHGcyztvevLQHmCy6aB9pwog6cCgYEAyuyzu81mH/CuC+gaM4A6
+    SHe79qCqJ2j8gUyvOPqT1Z8uHoANfSa/yYHf9khACgZgJeA0M2AwI8x23JJQAvzq
+    Df6mq7TNqRyU77oI3EvdRtqE4UilXBJSIbTbsk4G5+eAjQJhucKo9pv0B/0RodQH
+    aXUMizqo6VneWWelayHQz90CgYEA16lLAfMoNG9yvFE/0jckrtQ8xcnWiHkt4Ngt
+    dZOR4JPFEAZkH+Dsy3zUwrmT2XhjzyNhN1QlDfNCPrS0c2bUZibaHUYYJj96p94D
+    Okhod9b+Nl0VJ+098XjF10u4C+KExqDlgB1KMZbJAz9ucoOc1dWe9gWW2iT/4gms
+    d6Q8iY0CgYAM+qXuuakwYuMubA75B29nk3KRLuZn48dmHRFwChRhKOeqCjFcoSlW
+    VnT5muGnzgCK96bCiwihCWkYZhBAO5VEMZjOXDclOs2R+J7KwoQSrssB9Sok+E5x
+    WBh1+LnoIkHwvjRZKxu5WtbW28rfnQ8ujv+N4o8E7/ejQdcBDoYrTQ==
+    -----END RSA PRIVATE KEY-----
+  validateClient: false
+  caBundle:
+
 
 ## @section Hyperglance SAML parameters
 ## Hyperglance SAML Parameters

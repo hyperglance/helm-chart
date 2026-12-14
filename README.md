@@ -104,11 +104,11 @@ Username: admin
 Password: admin
 ```
 
-It is highly recommended you [change the password](https://support.hyperglance.com/knowledge/how-to-change-hyperglance-login-password) once you login.
+It is highly recommended you [change the password](https://support.hyperglance.com/knowledge/change-password) once you login.
 
 
 Upon login, you will need to go into settings and add your license.
-After that, go ahead and add your first cloud provider account or kubernetes cluster. You can find guides for all our supported cloud providers [here](https://support.hyperglance.com/knowledge/setup-configuration).
+After that, go ahead and add your first cloud provider account or kubernetes cluster. You can find guides for all our supported cloud providers [here](https://support.hyperglance.com/knowledge/integrations).
 
 ## Managing Users When Running The Helm Chart On Your Own Cluster
 
@@ -278,7 +278,7 @@ selection, resource sizing, context size, GPU layers).
 
 Hyperglance will utilise the service account configured during setup to poll AWS for resources.
 
-Create a role, select the trusted entity as the OIDC provider created in the prerequisites and assign a policy with the permissions required for Hyperglance - [these can be found here](https://support.hyperglance.com/knowledge/aws-iam-policy-requirements)
+Create a role, select the trusted entity as the OIDC provider created in the prerequisites and assign a policy with the permissions required for Hyperglance - [these can be found here](https://support.hyperglance.com/knowledge/adding-new-aws-accounts-to-hyperglance#access)
 
 We'll reduce the scope of this trust to only the service account we will create on EKS. On the newly created role in AWS IAM, edit the trust policy/trust relationship. It will look something like this by default:
 
