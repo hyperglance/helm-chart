@@ -3,9 +3,9 @@ entries:
   hyperglance-helm:
   - apiVersion: v2
     appVersion: 10.1.12
-    created: "2026-12-15T15:45:07.005466138Z"
+    created: "2026-12-15T15:45:46.258907711Z"
     description: Cloud visualisation, Security and Compliance monitoring system
-    digest: 027e340b7f00fe4aed69eb867ab22212affa836bd424e233d9f39628f613c814
+    digest: 14cc53095d4d5488b66a7977ded129f5b5c33befcaeb398e4424694154d48f8a
     home: https://www.hyperglance.com
     icon: https://hyperglance-public-assets.s3.us-east-2.amazonaws.com/hyperglance.png
     keywords:
@@ -3875,4 +3875,4 @@ entries:
     urls:
     - https://github.com/hyperglance/helm-chart/releases/download/v7.4.31/hyperglance-helm-7.4.31.tgz
     version: 7.4.31
-generated: "2026-12-15T15:45:07.00008401Z"
+generated: "2026-12-15T15:45:46.251713752Z"
